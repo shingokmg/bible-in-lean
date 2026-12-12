@@ -1,0 +1,21 @@
+bible-in-lean is dual-licensed.
+
+1. Code
+   The Lean source code in this repository (all *.lean files) is licensed
+   under the Apache License, Version 2.0. See LICENSE-APACHE for the full text.
+
+2. Documentation and data arrangement
+   The documentation (README and explanatory comments) and the selection
+   and arrangement of data in this repository are licensed under the
+   Creative Commons Attribution 4.0 International License (CC BY 4.0).
+   See LICENSE-CC-BY-4.0.
+
+3. Biblical names and numbers
+   Biblical personal names, genealogical relationships, and numerical values
+   taken from ancient texts are facts and are not subject to any rights claim
+   by the author of this repository. The licenses above apply only to the
+   original code, expression, selection, and arrangement contributed here.
+   Where secondary sources were consulted for numerical tables, they are
+   credited in the relevant files.
+
+Copyright 2026 Shingo Kumagai
